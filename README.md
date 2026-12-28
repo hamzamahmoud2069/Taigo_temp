@@ -1,7 +1,5 @@
 # Hamza's CP templates
 
-VS Code snippets as source files. `prefix` is what he types in the editor.
-
 ## Src/math
 
 - `primeFactorization.h` - prefix `primeFactorization`
