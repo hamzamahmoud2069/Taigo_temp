@@ -1,4 +1,3 @@
-// tc (prefix: tc)
 #include <bits/stdc++.h>
 using namespace std;
 // #ifndef ONLINE_JUDGE

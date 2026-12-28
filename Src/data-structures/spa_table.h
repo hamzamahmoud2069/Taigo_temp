@@ -1,4 +1,3 @@
-// spa_table (prefix: spa_table)
 template <auto merge>
 struct sparse
 {

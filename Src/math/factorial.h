@@ -1,4 +1,3 @@
-// factorial (prefix: factorial)
 Mint fact[N], inv_fact[N];
 void pre_fact(int n) {
   fact[0] = 1;

@@ -1,4 +1,4 @@
-// 2d_prf_dif (prefix: 2d_prf_dif) - fragment: paste inside main()
+// fragment: paste inside main()
 vector<vector<int>> diff(n + 1, vector<int>(n + 1));
 int q;
 cin >> q;

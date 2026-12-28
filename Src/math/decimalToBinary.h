@@ -1,4 +1,3 @@
-// decimalToBinary (prefix: decimalToBinary)
 string dectobin(int64_t n) {
   if (!n) {
     return "0";

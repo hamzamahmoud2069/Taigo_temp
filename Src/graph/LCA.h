@@ -1,4 +1,3 @@
-// LCA (prefix: LCA)
 struct LCA {
   int n, lg;
   vector<vector<int>> up;

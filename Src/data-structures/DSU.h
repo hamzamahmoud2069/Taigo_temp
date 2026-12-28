@@ -1,4 +1,3 @@
-// DSU (prefix: DSU)
 struct DSU
 {
     vector<int> rank, parent, size;

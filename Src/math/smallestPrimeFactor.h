@@ -1,4 +1,4 @@
-// smallestPrimeFactor (prefix: smallestPrimeFactor) - fragment: paste inside main()
+// fragment: paste inside main()
 vector<short> spf($1 + 10);
 for (int i = 2; i * i <= $1; i++) {
   if (spf[i]) {

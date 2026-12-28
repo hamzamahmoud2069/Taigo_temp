@@ -1,4 +1,3 @@
-// big_int (prefix: big_int)
 // Big Integer Template
 // https://codeforces.com/blog/entry/74200
 struct big_int {

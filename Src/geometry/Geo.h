@@ -1,4 +1,3 @@
-// Geo (prefix: Geo)
 #define ld long double
 // صلي على محمد
 ld pie = acos(-1);

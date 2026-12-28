@@ -1,4 +1,3 @@
-// seg_tree (prefix: seg_tree)
 struct Node {
   int64_t sum;
   Node() { sum = 0; }

@@ -1,4 +1,3 @@
-// combinatorics (prefix: combinatorics)
 int64_t nCr(int64_t n, int64_t r) {
   if (r > n || r < 0) {
     return 0;

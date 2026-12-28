@@ -1,4 +1,4 @@
-// sieve (prefix: sieve) - fragment: paste inside main()
+// fragment: paste inside main()
 vector<int> primes;
 bitset<N + 1> comp;
 comp[0] = comp[1] = 1;

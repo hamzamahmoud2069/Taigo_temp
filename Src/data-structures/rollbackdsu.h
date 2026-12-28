@@ -1,4 +1,3 @@
-// rollbackdsu (prefix: rollbackdsu)
 // dsu with roll back
 struct dsu
 {

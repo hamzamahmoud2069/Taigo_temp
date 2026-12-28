@@ -1,4 +1,3 @@
-// fast_scanner (prefix: fast_scanner)
 struct FastScanner {
   static constexpr int BUFSIZE = 1 << 16;
   int idx = 0, size = 0;

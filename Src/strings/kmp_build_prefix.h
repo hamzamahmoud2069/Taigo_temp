@@ -1,4 +1,3 @@
-// kmp_build_prefix (prefix: kmp_build_prefix)
 template <typename T>
 vector<int> kmp(const T &a) {
   int n = int(a.size());

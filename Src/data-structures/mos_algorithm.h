@@ -1,4 +1,3 @@
-// MO's_Algorithm (prefix: MO's_Algorithm)
 struct Query {
   int l, r, ind;
   Query() { l = r = -1; }

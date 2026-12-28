@@ -1,4 +1,3 @@
-// fenwick_tree (prefix: fenwick_tree)
 struct BIT {
   vector<int> tree;
   BIT(int n) { tree.assign(n + 5, {}); }

@@ -1,4 +1,4 @@
-// runtime (prefix: runtime) - fragment: paste inside main()
+// fragment: paste inside main()
 auto begin = std::chrono::high_resolution_clock::now();
 auto end = std::chrono::high_resolution_clock::now();
 auto elapsed = std::chrono::duration_cast<std::chrono::nanoseconds>(end - begin);

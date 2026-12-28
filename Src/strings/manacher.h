@@ -1,4 +1,3 @@
-// manacher (prefix: manacher)
 template <typename T>
 vector<int> manacher_odd(T a) {
   int n = int(a.size());

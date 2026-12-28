@@ -1,4 +1,3 @@
-// sack_algorithm (prefix: sack_algorithm)
 int big[N], sz[N];
 void dfsSize(int node, int par) {
   sz[node] = 1;

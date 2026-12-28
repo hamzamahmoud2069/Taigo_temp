@@ -1,4 +1,3 @@
-// lazy_seg_tree (prefix: lazy_seg_tree)
 struct TreeNode {
   int64_t sum;
   TreeNode() { sum = 0; }

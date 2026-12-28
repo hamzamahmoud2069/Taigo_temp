@@ -1,4 +1,3 @@
-// Z_function (prefix: Z_function)
 template <typename T>
 vector<int> Z_function(const T &a) {
   int n = int(a.size());

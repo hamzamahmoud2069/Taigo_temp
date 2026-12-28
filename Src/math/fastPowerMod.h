@@ -1,4 +1,3 @@
-// fastPowerMod (prefix: fastPowerMod)
 int64_t MOD = 1e9 + 7;
 int64_t fpm(int64_t b, int64_t p) {
   if (!p) return 1;

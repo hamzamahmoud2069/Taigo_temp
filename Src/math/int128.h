@@ -1,4 +1,3 @@
-// int128 (prefix: int128)
 __int128 read() {
     __int128 x = 0, f = 1;
     char ch = getchar();

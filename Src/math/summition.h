@@ -1,4 +1,3 @@
-// summition (prefix: summition)
 using i128 = __int128_t;
 
 i128 sum1(i128 n) {

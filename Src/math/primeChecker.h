@@ -1,4 +1,3 @@
-// primeChecker (prefix: primeChecker)
 bool isPrime(int64_t n) {
   if (n == 2) {
     return true;

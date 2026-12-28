@@ -1,4 +1,3 @@
-// trie (prefix: trie)
 struct Node {
   int cnt {};
 };

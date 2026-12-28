@@ -1,4 +1,3 @@
-// binary_trie (prefix: binary_trie)
 struct Node {
   int cnt {};
 };

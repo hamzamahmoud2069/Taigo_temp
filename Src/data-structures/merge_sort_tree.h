@@ -1,4 +1,3 @@
-// merge_sort_tree (prefix: merge_sort_tree)
 struct Node {
   vector<int> a;
   vector<int> pfx;

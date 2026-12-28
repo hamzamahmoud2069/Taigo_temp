@@ -1,4 +1,3 @@
-// floyd (prefix: floyd)
 const long long INF = 1e18;
 
 void floydWarshall(vector<vector<long long>> &dist, int n)

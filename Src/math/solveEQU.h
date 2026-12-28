@@ -1,4 +1,3 @@
-// solveEQU (prefix: solveEQU)
 vector<double> solveQuadratic(double a, double b, double c) {
     vector<double> roots;
     double d = b * b - 4 * a * c;

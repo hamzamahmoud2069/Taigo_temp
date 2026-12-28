@@ -1,4 +1,3 @@
-// monotonicstack (prefix: monotonicstack)
 #define pb push_back
 template <typename T>
 struct MonotonicStack {
