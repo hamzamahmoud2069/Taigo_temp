@@ -115,7 +115,7 @@ Taigo_temp
 | [`rollbackdsu.h`](Src/data-structures/rollbackdsu.h) | DSU with rollback, for offline and segment-tree-over-time problems. |
 | [`sack_algorithm.h`](Src/data-structures/sack_algorithm.h) | DSU on tree (small-to-large) template with the `add` hook left open. |
 | [`seg_tree.h`](Src/data-structures/seg_tree.h) | Generic segment tree: point update, range query, merge supplied as a lambda. |
-| [`spa_table.h`](Src/data-structures/spa_table.h) | Sparse table for idempotent range queries (min, max, gcd, and...). |
+| [`spa_table.h`](Src/data-structures/spa_table.h) | Sparse table for idempotent range queries: min, max, gcd, bitwise and. |
 | [`trie.h`](Src/data-structures/trie.h) | Lowercase-letter trie: insert a word, count words sharing a prefix. |
 
 ### Geometry
