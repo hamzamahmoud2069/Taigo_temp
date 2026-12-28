@@ -78,8 +78,3 @@ VS Code snippets as source files. `prefix` is what he types in the editor.
 - `bitmaskrules.md` - prefix `bitmaskrules` (notes, not code)
 - `temp.cpp` - prefix `temp`
 
-## Notes
-
-Six snippets are statement fragments, not headers: sieve, smallestPrimeFactor, 2dpref, 2d_prf_dif, inout, runtime. Paste them inside main().
-Two of them were cut off in the original file and are repaired here: sieve was missing its closing brace, and 2d_prf_dif was missing its opening (the diff array and the query loop), rebuilt as a plain 2D difference array.
-Four files still contain the editor tab stop `$1` where a value has to be filled in: ModularOperations, smallestPrimeFactor, leet, inout.
